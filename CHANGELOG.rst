@@ -41,6 +41,9 @@ Bug fixes and small improvements:
   is used. (:issue:`1358`)
 - Fix missing files in the Cobertura report if the names of files in the same
   directory only differ in ``.`` and ``_``. (:issue:`1364`)
+- Fix the list of missing lines in the text report with
+  :option:`--txt-metric=condition <--txt-metric>` if a condition is only partly
+  covered. (:issue:`1366`)
 
 Documentation:
 
