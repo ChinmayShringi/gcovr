@@ -1806,7 +1806,7 @@ class LineCoverage(CoverageBase):
     def has_uncovered_conditions(self) -> bool:
         """Test if the line has uncovered conditions."""
         return not all(
-            conditioncov.is_covered or conditioncov.is_excluded
+            conditioncov.is_fully_covered or conditioncov.is_excluded
             for conditioncov in self.conditions()
         )
 
