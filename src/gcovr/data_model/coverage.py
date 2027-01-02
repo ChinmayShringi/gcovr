@@ -884,12 +884,12 @@ class ConditionCoverage(CoverageBase):
 
     @property
     def is_covered(self) -> bool:
-        """Return True if the condition is covered."""
+        """Return True if the condition is partially covered."""
         return self.is_reportable and self.covered > 0
 
     @property
     def is_fully_covered(self) -> bool:
-        """Return True if the condition is covered."""
+        """Return True if the condition is fully covered."""
         return self.is_reportable and self.covered == self.count
 
 
